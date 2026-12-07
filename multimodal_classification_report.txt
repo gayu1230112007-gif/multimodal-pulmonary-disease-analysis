@@ -1,0 +1,28 @@
+MULTIMODAL PULMONARY DISEASE CLASSIFICATION
+==================================================
+
+Image features: 64
+Text features: 3000
+Combined features: 3064
+
+Training reports: 1953
+Testing reports: 486
+
+Accuracy: 0.6152
+Precision: 0.5917
+Recall: 0.5683
+F1 Score: 0.5798
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       0.63      0.66      0.65       259
+    Abnormal       0.59      0.57      0.58       227
+
+    accuracy                           0.62       486
+   macro avg       0.61      0.61      0.61       486
+weighted avg       0.61      0.62      0.61       486
+
+Confusion Matrix:
+[[170  89]
+ [ 98 129]]
